@@ -9,7 +9,7 @@ library(selectiveInference)
 library(tidyverse)
 
 # county data
-county_data = read_csv('final-data.csv')
+county_data = read_csv('final-data.csv.gz')
 
 # set seed
 set.seed(2023)

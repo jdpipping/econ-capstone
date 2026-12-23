@@ -24,7 +24,7 @@ library(selectiveInference)
 library(tidyverse)
 
 # read in data
-county_data = read_csv('final-data.csv')
+county_data = read_csv('final-data.csv.gz')
 
 # set seed
 set.seed(2023)

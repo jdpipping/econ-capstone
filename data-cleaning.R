@@ -2,8 +2,8 @@
 library(tidyverse)
 
 # read in data
-data <- read_csv('2023-county-data.csv')
-additional_data <- read_csv('2023-additional-data.csv')
+data <- read_csv('2023-county-data.csv.gz')
+additional_data <- read_csv('2023-additional-data.csv.gz')
 
 # combine datasets
 combined_data <- data |> 
@@ -114,4 +114,4 @@ final_data <- combined_data |>
   na.omit()
 
 # write final dataset
-write_csv(final_data, 'final-data.csv')
+write_csv(final_data, 'final-data.csv.gz')
